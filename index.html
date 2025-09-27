@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TesisAvanzadas - Desarrollo Profesional de Tesis y Proyectos Académicos</title>
+    <meta name="description" content="Servicios profesionales de desarrollo de tesis, titulación, revisión Turnitin y simulación de sustentación. Acompañamiento académico especializado para tu éxito universitario.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <span class="logo-text">TesisAvanzadas</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a>
+                    <a href="#nosotros" class="nav-link" data-section="nosotros">Nosotros</a>
+                    <a href="#servicios" class="nav-link" data-section="servicios">Servicios</a>
+                    <a href="#contactanos" class="nav-link" data-section="contactanos">Contáctanos</a>
+                </nav>
+
+                <!-- Desktop CTA -->
+                <div class="cta-desktop">
+                    <button class="btn btn-primary" onclick="scrollToSection('contactanos')">Consulta Gratis</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon" style="display: none;"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="nav-mobile" id="mobileNav">
+                <a href="#inicio" class="nav-mobile-link" data-section="inicio" onclick="closeMobileMenu()">Inicio</a>
+                <a href="#nosotros" class="nav-mobile-link" data-section="nosotros" onclick="closeMobileMenu()">Nosotros</a>
+                <a href="#servicios" class="nav-mobile-link" data-section="servicios" onclick="closeMobileMenu()">Servicios</a>
+                <a href="#contactanos" class="nav-mobile-link" data-section="contactanos" onclick="closeMobileMenu()">Contáctanos</a>
+                <button class="btn btn-primary btn-full" onclick="scrollToSection('contactanos'); closeMobileMenu();">Consulta Gratis</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-left">
+                        <h1 class="hero-title">
+                            Tu Éxito Académico
+                            <span class="hero-subtitle">Es Nuestro Compromiso</span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            Servicios especializados en desarrollo de tesis, titulación y preparación para sustentación. 
+                            Convierte tu proyecto académico en un éxito garantizado.
+                        </p>
+
+                        <!-- Features List -->
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i data-lucide="check-circle" class="feature-icon"></i>
+                                <span>Acompañamiento personalizado en todo el proceso</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check-circle" class="feature-icon"></i>
+                                <span>Metodología probada y actualizada</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check-circle" class="feature-icon"></i>
+                                <span>Revisión anti-plagio con Turnitin</span>
+                            </div>
+                            <div class="feature-item">
+                                <i data-lucide="check-circle" class="feature-icon"></i>
+                                <span>Simulación completa de sustentación</span>
+                            </div>
+                        </div>
+
+                        <!-- CTA Buttons -->
+                        <div class="hero-cta">
+                            <button class="btn btn-secondary btn-lg" onclick="scrollToSection('contactanos')">
+                                Inicia Tu Proyecto
+                            </button>
+                            <button class="btn btn-outline btn-lg" onclick="scrollToSection('servicios')">
+                                Ver Servicios
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hero-right">
+                        <!-- Stats Cards -->
+                        <div class="stats-cards">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i data-lucide="users"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-value">100+</div>
+                                    <div class="stat-label">Estudiantes Graduados</div>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-value">98%</div>
+                                    <div class="stat-label">Tesis Aprobadas</div>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i data-lucide="clock"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-value">15+</div>
+                                    <div class="stat-label">Años de Experiencia</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Trust Badge -->
+                        <div class="trust-badge">
+                            <div class="trust-text">Certificados por</div>
+                            <div class="trust-title">Instituciones Académicas Nacionales</div>
+                            <div class="trust-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="nosotros">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Nosotros</span>
+                    <h2 class="section-title">Expertos en Desarrollo Académico</h2>
+                    <p class="section-description">
+                        Somos un equipo multidisciplinario de profesionales dedicados a acompañar estudiantes 
+                        en la culminación exitosa de sus proyectos de tesis y procesos de titulación.
+                    </p>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="mission-vision">
+                    <div class="card">
+                        <h3>Nuestra Misión</h3>
+                        <p>
+                            Facilitar el proceso de titulación universitaria mediante servicios especializados 
+                            de desarrollo de tesis, brindando acompañamiento académico personalizado que garantice 
+                            la excelencia en la investigación y la presentación de resultados.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Nuestra Visión</h3>
+                        <p>
+                            Ser reconocidos como la empresa líder en servicios de desarrollo académico, 
+                            contribuyendo significativamente al avance de la educación superior y la formación 
+                            de profesionales altamente calificados en el país.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Values -->
+                <div class="values-section">
+                    <h3 class="subsection-title">Nuestros Valores</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i data-lucide="target"></i>
+                            </div>
+                            <h4>Excelencia Académica</h4>
+                            <p>Nos comprometemos con los más altos estándares de calidad en cada proyecto.</p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <h4>Acompañamiento Humano</h4>
+                            <p>Brindamos apoyo emocional y académico durante todo el proceso de tesis.</p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i data-lucide="lightbulb"></i>
+                            </div>
+                            <h4>Innovación Metodológica</h4>
+                            <p>Aplicamos las técnicas más actuales en investigación y redacción académica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="team-section">
+                    <h3 class="subsection-title">Nuestro Equipo</h3>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="team-avatar">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <h4>Mg. Julio Gerardo Palomino Flores</h4>
+                            <p class="team-role">Director Académico</p>
+                            <p class="team-specialty">Metodología de Investigación</p>
+                            <span class="team-experience">5 años</span>
+                        </div>
+                        
+                        <div class="team-card">
+                            <div class="team-avatar">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <h4>Mg. Enrique Augusto Carrasco Barba</h4>
+                            <p class="team-role">Especialista en Redacción</p>
+                            <p class="team-specialty">Normas APA y Vancouver</p>
+                            <span class="team-experience">3 años</span>
+                        </div>
+                        
+                        <div class="team-card">
+                            <div class="team-avatar">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <h4>Lic. Enrique Humberto Carrasco Barba</h4>
+                            <p class="team-role">Consultora en Estadística</p>
+                            <p class="team-specialty">Análisis de Datos</p>
+                            <span class="team-experience">3 años</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="achievements-section">
+                    <h3 class="subsection-title">Nuestros Logros</h3>
+                    <div class="achievements-grid">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i data-lucide="book-open"></i>
+                            </div>
+                            <div class="achievement-value">100+</div>
+                            <div class="achievement-label">Tesis Completadas</div>
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i data-lucide="users"></i>
+                            </div>
+                            <div class="achievement-value">98%</div>
+                            <div class="achievement-label">Tasa de Aprobación</div>
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <div class="achievement-value">5+</div>
+                            <div class="achievement-label">Años de Experiencia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Servicios</span>
+                    <h2 class="section-title">Servicios Especializados para tu Éxito</h2>
+                    <p class="section-description">
+                        Ofrecemos un portafolio completo de servicios académicos diseñados para acompañarte 
+                        en cada etapa de tu proceso de titulación universitaria.
+                    </p>
+                </div>
+
+                <!-- Services Grid -->
+                <div class="services-grid">
+                    <div class="service-card popular">
+                        <span class="popular-badge">Más Popular</span>
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i data-lucide="file-text"></i>
+                            </div>
+                            <div class="service-info">
+                                <h3>Proyecto de Tesis</h3>
+                                <p>Desarrollo completo de tu proyecto de tesis desde la concepción de la idea hasta la defensa final.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Introducción</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Problema General</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Objetivos General + específicas</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Hipótesis General + específicas</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Marco teórico</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Justificación teorica, practica, metodologíca</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Metodología</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Matriz de consistencia y Operacionalidad</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Pruebas no paramétricas</span>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="service-details">
+                            <div class="service-duration">
+                                <span class="label">Duración</span>
+                                <span class="value">1-3 meses</span>
+                            </div>
+                            <div class="service-price">
+                                <span class="label">Precio</span>
+                                <span class="value">Desde S/.700</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-full" onclick="scrollToSection('contactanos')">
+                            Solicitar Información
+                        </button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i data-lucide="graduation-cap"></i>
+                            </div>
+                            <div class="service-info">
+                                <h3>Proceso de Titulación</h3>
+                                <p>Acompañamiento integral en todos los trámites y requisitos para tu titulación universitaria.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Planteamiento de título</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Introducción </span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Problema General</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Objetivos General + específicas</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Marco teórico</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Metodología</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Matriz de consistencia y Operacionalidad</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Análisis y Resultados Estadísticos y Discusión</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Conclusiones y recomendaciones</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Materiales y presupuesto</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Bibliografía</span>
+                            </div>
+                        </div>
+                        <!-- Descripcion: -->
+                       
+                        
+                        <!--  -->
+                        
+                        <div class="service-details">
+                            <div class="service-duration">
+                                <span class="label">Duración</span>
+                                <span class="value">1-3 meses</span>
+                            </div>
+                            <div class="service-price">
+                                <span class="label">Precio</span>
+                                <span class="value">Desde S/.1200</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline btn-full" onclick="scrollToSection('contactanos')">
+                            Solicitar Información
+                        </button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i data-lucide="shield"></i>
+                            </div>
+                            <div class="service-info">
+                                <h3>Revisión Turnitin</h3>
+                                <p>Verificación anti-plagio profesional y corrección de similitudes para garantizar originalidad.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Análisis de similitud completo</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Reporte detallado</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Corrección de coincidencias</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Certificado de originalidad</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-details">
+                            <div class="service-duration">
+                                <span class="label">Duración</span>
+                                <span class="value">3-7 días</span>
+                            </div>
+                            <div class="service-price">
+                                <span class="label">Precio</span>
+                                <span class="value">Desde S/.100</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline btn-full" onclick="scrollToSection('contactanos')">
+                            Solicitar Información
+                        </button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon">
+                                <i data-lucide="presentation"></i>
+                            </div>
+                            <div class="service-info">
+                                <h3>Simulación de Sustentación</h3>
+                                <p>Preparación completa para tu defensa de tesis con simulacros y retroalimentación.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="service-features">
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Preparación de presentación</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Simulacros de defensa</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Manejo de preguntas difíciles</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Técnicas de comunicación</span>
+                            </div>
+                            <div class="feature">
+                                <i data-lucide="check-circle"></i>
+                                <span>Confianza y seguridad</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-details">
+                            <div class="service-duration">
+                                <span class="label">Duración</span>
+                                <span class="value">1-3 semanas</span>
+                            </div>
+                            <div class="service-price">
+                                <span class="label">Precio</span>
+                                <span class="value">Desde S/300</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline btn-full" onclick="scrollToSection('contactanos')">
+                            Solicitar Información
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Why Choose Us -->
+                <div class="why-choose-us">
+                    <h3 class="subsection-title">¿Por Qué Elegirnos?</h3>
+                    <div class="reasons-grid">
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <i data-lucide="users"></i>
+                            </div>
+                            <h4>Equipo Especializado</h4>
+                            <p>Profesionales con maestría y experiencia en diversas áreas académicas</p>
+                        </div>
+                        
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <h4>Entrega Oportuna</h4>
+                            <p>Cumplimos con los plazos establecidos sin comprometer la calidad</p>
+                        </div>
+                        
+                        <div class="reason-item">
+                            <div class="reason-icon">
+                                <i data-lucide="star"></i>
+                            </div>
+                            <h4>Calidad Garantizada</h4>
+                            <p>98% de tesis aprobadas en primera instancia por nuestros clientes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Section -->
+                <div class="services-cta">
+                    <h3>¿No estás seguro cuál servicio necesitas?</h3>
+                    <p>
+                        Nuestros expertos pueden ayudarte a identificar exactamente qué servicios 
+                        se adaptan mejor a tus necesidades académicas y presupuesto.
+                    </p>
+                    <button class="btn btn-primary btn-lg" onclick="scrollToSection('contactanos')">
+                        Consulta Gratuita Personalizada
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contactanos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Contacto</span>
+                    <h2 class="section-title">Inicia Tu Proyecto Hoy</h2>
+                    <p class="section-description">
+                        Estamos aquí para ayudarte. Contáctanos y recibe una consulta gratuita 
+                        personalizada para tu proyecto académico.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <!-- Contact Form -->
+                    <div class="contact-form-section">
+                        <div class="form-header">
+                            <i data-lucide="message-circle"></i>
+                            <h3>Envíanos un Mensaje</h3>
+                        </div>
+
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Nombre Completo *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Tu nombre completo">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Teléfono</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+593 99 123 4567">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Servicio de Interés</label>
+                                <select id="service" name="service">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="proyecto-tesis">Proyecto de Tesis</option>
+                                    <option value="titulacion">Proceso de Titulación</option>
+                                    <option value="turnitin">Revisión Turnitin</option>
+                                    <option value="sustentacion">Simulación de Sustentación</option>
+                                    <option value="consulta">Consulta General</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Mensaje *</label>
+                                <textarea id="message" name="message" rows="4" required 
+                                    placeholder="Cuéntanos sobre tu proyecto, necesidades específicas, plazos, etc."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg btn-full">
+                                <i data-lucide="send"></i>
+                                Enviar Mensaje
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div class="success-message" id="successMessage" style="display: none;">
+                            <i data-lucide="check-circle"></i>
+                            <h4>¡Mensaje Enviado!</h4>
+                            <p>Hemos recibido tu consulta. Te contactaremos en las próximas 24 horas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info-section">
+                        <h3>Información de Contacto</h3>
+                        
+                        <div class="contact-info-grid">
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Teléfono</h4>
+                                    <p class="contact-value">+51 933234413</p>
+                                    <p class="contact-description">Lunes a Viernes, 8:30 AM - 6:00 PM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p class="contact-value">info@tesisavanzadas.com</p>
+                                    <p class="contact-description">Respuesta en menos de 24 horas</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Ubicación</h4>
+                                    <p class="contact-value">Piura, Perú</p>
+                                    <p class="contact-description">Consultas presenciales con cita previa</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="clock"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Horarios</h4>
+                                    <p class="contact-value">Lun - Vie: 8:00 AM - 6:00 PM</p>
+                                    <p class="contact-description">Sáb: 9:00 AM - 3:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Section -->
+                        <div class="faq-section">
+                            <h4>Preguntas Frecuentes</h4>
+                            <div class="faq-items">
+                                <div class="faq-item">
+                                    <p class="faq-question">¿Cuánto tiempo toma desarrollar una tesis?</p>
+                                    <p class="faq-answer">Típicamente entre 1-3 meses, dependiendo de la complejidad.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <p class="faq-question">¿Ofrecen garantía de aprobación?</p>
+                                    <p class="faq-answer">Sí, el 98% de nuestras tesis son aprobadas en primera instancia.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <p class="faq-question">¿Manejan todas las áreas académicas?</p>
+                                    <p class="faq-answer">Sí, tenemos especialistas en todas las disciplinas universitarias.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Main Footer Content -->
+            <div class="footer-content">
+                <!-- Company Info -->
+                <div class="footer-company">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <span class="logo-text">TesisAvanzadas</span>
+                    </div>
+                    <p class="footer-description">
+                        Tu socio estratégico en el desarrollo de proyectos académicos. 
+                        Especialistas en tesis, titulación y éxito universitario.
+                    </p>
+                    
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <nav class="footer-nav">
+                        <a href="#inicio" onclick="scrollToSection('inicio')">Inicio</a>
+                        <a href="#nosotros" onclick="scrollToSection('nosotros')">Nosotros</a>
+                        <a href="#servicios" onclick="scrollToSection('servicios')">Servicios</a>
+                        <a href="#contactanos" onclick="scrollToSection('contactanos')">Contáctanos</a>
+                    </nav>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-services">
+                    <h4>Nuestros Servicios</h4>
+                    <div class="services-list">
+                        <div>Proyecto de Tesis</div>
+                        <div>Proceso de Titulación</div>
+                        <div>Revisión Turnitin</div>
+                        <div>Simulación de Sustentación</div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+51 933234413</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>info@tesisavanzadas.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Piura, Perú</span>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <button class="btn btn-primary btn-sm" onclick="scrollToSection('contactanos')">
+                        Consulta Gratis
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    © 2025 TesisAvanzandas. Todos los derechos reservados.
+                </div>
+                <div class="footer-legal">
+                    <a href="#" onclick="alert('Términos de Servicio: El uso de esta página implica aceptar nuestras condiciones sobre asesoría académica.')">Términos de Servicio</a>
+                    <a href="#" onclick="alert('Política de Privacidad: Recopilamos únicamente los datos necesarios para contactarte y brindarte asesoría académica. No compartimos tu información con terceros. Puedes solicitar la eliminación de tus datos escribiéndonos a info@tesisavanzadas.com')">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
